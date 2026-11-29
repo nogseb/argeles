@@ -309,7 +309,7 @@ footer ol{padding-left:18px; margin:6px 0 0; display:grid; gap:2px}
       <h3>La maison</h3>
       <dl class="facts">
         <dt>Adresse</dt><dd><span id="addr">6 rue de l'Église, 66200 Théza</span> <button class="chip" type="button" id="copyaddr" style="margin-left:4px">Copier</button><br><a href="https://www.openstreetmap.org/search?query=6%20rue%20de%20l%27%C3%89glise%2C%20Th%C3%A9za" target="_blank" rel="noopener">Ouvrir dans OpenStreetMap</a></dd>
-        <dt>Dates</dt><dd>Échange du lundi 28 décembre au dimanche 3 janvier. Séb, Hélia et Noé arrivent le mardi 29, après Sigean. Pauline et Jules arrivent en train le mercredi 30 à 20h05 en gare de Perpignan. Départ le 2 au soir ou le 3, selon l'envie et la météo.</dd>
+        <dt>Dates</dt><dd>Échange du lundi 28 décembre au dimanche 3 janvier. Séb, Hélia et Noé arrivent le mardi 29 vers 12h30. Pauline et Jules arrivent en train le mercredi 30 à 20h05 en gare de Perpignan. Départ le 2 au soir ou le 3, selon l'envie et la météo.</dd>
         <dt>Pièces</dt><dd>Grand salon et salle à manger avec la cuisine, 3 chambres à l'étage, une grande salle de jeux avec télévision, une salle de bain (baignoire, douche, double vasque), WC indépendant, buanderie, garage.</dd>
         <dt>Dehors</dt><dd>Jardin, grande terrasse, pergola et table pour dix, panier de basket. La piscine sécurisée sera fermée en hiver.</dd>
         <dt>À vérifier</dt><dd>Répartition des lits, chauffage, linge de maison, heure d'arrivée et remise des clés.</dd>
@@ -352,7 +352,7 @@ footer ol{padding-left:18px; margin:6px 0 0; display:grid; gap:2px}
 <section id="programme" class="wrap">
   <div class="sec-h">
     <h2>Programme jour par jour</h2>
-    <p>Une proposition souple : une sortie par jour au plus, et les fêtes d'Argelès en fin d'après-midi. Retour de Nantes à Toulouse le lundi 28 vers 18h. Séb, Hélia et Noé partent le mardi 29 en passant par Sigean ; Pauline et Jules arrivent en train à Perpignan le mercredi 30 à 20h05. Retour le 2 au soir ou le 3, selon l'envie et la météo.</p>
+    <p>Une proposition souple : une sortie par jour au plus, et les fêtes d'Argelès en fin d'après-midi. Retour de Nantes à Toulouse le lundi 28 vers 18h. Séb, Hélia et Noé partent le mardi 29 en fin de matinée. Le mercredi 30, journée à Sigean, puis la gare de Perpignan sur le retour pour accueillir Pauline et Jules à 20h05. Retour le 2 au soir ou le 3, selon l'envie et la météo.</p>
   </div>
   <div class="days" id="days"></div>
   <p class="note">Les horaires des fêtes reprennent l'édition 2025-2026, la seule publiée à ce jour. Le programme 2026-2027 sort en général début décembre sur le site de la ville.</p>
@@ -467,8 +467,8 @@ footer ol{padding-left:18px; margin:6px 0 0; display:grid; gap:2px}
     <div class="panel">
       <h3>Trajet</h3>
       <ul>
-        <li>Toulouse – Théza : environ 210 km, 2 h 15 par l'A61 puis l'A9, sortie Perpignan-Sud. Le 29, arrêt à Sigean (sortie 39).</li>
-        <li>Pauline et Jules arrivent en train le mercredi 30 à 20h05, gare de Perpignan, à 15–20 minutes de la maison : partir de Théza vers 19h40.</li>
+        <li>Toulouse – Théza : environ 210 km, 2 h 15 par l'A61 puis l'A9, sortie Perpignan-Sud.</li>
+        <li>Pauline et Jules arrivent en train le mercredi 30 à 20h05, gare de Perpignan, à 15–20 minutes de la maison . Le 30, on y passe en revenant de Sigean : départ de la réserve vers 19h15.</li>
         <li>Sortie Perpignan-Sud, puis la voie rapide vers Argelès.</li>
         <li>Théza – Argelès : 15 minutes ; prévoir un conducteur pour le retour du réveillon.</li>
         <li>Pour l'Espagne : carte d'identité ou passeport pour chacun, enfants compris.</li>
@@ -515,7 +515,7 @@ footer ol{padding-left:18px; margin:6px 0 0; display:grid; gap:2px}
 /* ------------------------------------------------------------------
    Contenu du séjour : c'est ici qu'il faut intervenir pour modifier.
    ------------------------------------------------------------------ */
-const ARRIVAL = "2026-12-29T08:30:00+01:00";
+const ARRIVAL = "2026-12-29T10:00:00+01:00";
 const MIDNIGHT = "2027-01-01T00:00:00+01:00";
 
 const PLACES = {
@@ -538,12 +538,11 @@ const PLACES = {
 };
 
 const DAYS = [
-  {d:"2026-12-29", title:"Safari à Sigean, en route vers Théza", places:["maison"],
-   slots:[["8h30","Départ de Toulouse avec Hélia et Noé. Environ 1 h 45 jusqu'à la Réserve africaine de Sigean, sur l'A9."],["10h30–15h30","Safari en voiture (lions, rhinocéros, girafes), puis le parc à pied avec les ours, les éléphants et les zèbres. Déjeuner sur place."],["16h","Route vers Théza, environ 45 minutes. Installation chez Lucile."],["Soir","Premier tour du village et du parc, dîner à la maison."],["Variante","Rester pour les Lumières d'Afrique : lanternes géantes allumées à 17h30, comprises dans le billet. Arrivée à Théza vers 20h, à caler avec Lucile."]],
-   warn:"Billets en ligne obligatoires, avec un créneau d'entrée entre 10h et 16h. Toute sortie du parc est définitive."},
-  {d:"2026-12-30", title:"À trois, puis la gare de Perpignan", places:["maison","larrieu","esplanade","perpignan"],
-   slots:[["Matin","Marché du mercredi à Théza, puis courses du réveillon à Elne : les magasins ferment tôt le 31."],["Début d'après-midi","Balade dans les dunes et les lagunes du Mas Larrieu."],["15h–17h","Initiation au rugby et dernières séances de kart à voile sur l'esplanade d'Argelès, balades à poney."],["19h40","Départ de Théza vers la gare de Perpignan."],["20h05","Arrivée du train de Pauline et Jules, puis retour à Théza et dîner à cinq."]],
-   warn:"Prévoir un dîner simple, prêt d'avance : retour à la maison vers 20h40."},
+  {d:"2026-12-29", title:"Arrivée à Théza", places:["maison","elne","esplanade","larrieu"],
+   slots:[["10h","Départ de Toulouse avec Hélia et Noé, sans se presser après le retour de Nantes. Environ 2 h 15 de route."],["12h30","Arrivée chez Lucile, déjeuner, installation."],["Début d'après-midi","Courses du réveillon à Elne, à 5 minutes : les magasins ferment tôt le 31."],["15h–19h","Animations enfants sur l'esplanade d'Argelès (poneys, kart à voile), ou balade au Mas Larrieu."],["Soir","Dîner à la maison, premier tour du village et du parc."]]},
+  {d:"2026-12-30", title:"Safari et Lumières d'Afrique, puis la gare", places:["maison","perpignan"],
+   slots:[["Matin","Saut au marché du mercredi à Théza si l'on est prêts tôt."],["10h30","Départ vers la Réserve africaine de Sigean, environ 45 minutes."],["11h15–17h","Safari en voiture (lions, rhinocéros, girafes), puis le parc à pied avec les ours, les éléphants et les zèbres. Pause goûter."],["17h30","Allumage des Lumières d'Afrique, lanternes géantes comprises dans le billet. Dîner sur le pouce sur place."],["19h15","Départ vers la gare de Perpignan, environ 40 minutes."],["20h05","Arrivée du train de Pauline et Jules, puis retour à Théza vers 20h30."]],
+   warn:"Billets en ligne obligatoires, créneau d'entrée à réserver ; toute sortie du parc est définitive. Par forte tramontane, inverser avec le mardi et garder la gare le 30. En cas de retard du train, prévoir de quoi patienter dans la voiture."},
   {d:"2026-12-31", star:true, title:"Saint-Sylvestre", places:["esplanade","figueres"],
    slots:[["Journée","Au choix : musée Dalí à Figueres, Perpignan et le Castillet, ou une journée calme au village."],["Fin d'après-midi","Préparation du dîner, apéritif à la maison."],["21h","Réveillon sur l'esplanade d'Argelès : DJ et piste de danse en bord de mer."],["Minuit","Feu d'artifice au-dessus de la mer."]],
    warn:"Théza est à 15 minutes d'Argelès : prévoir un conducteur pour le retour après minuit. Le Château royal de Collioure est souvent fermé le 31."},
@@ -612,9 +611,9 @@ const TRIPS = [
   {name:"Sentier du littoral", place:"racou", dist:"Départ à 18 km · 2 h à pied", tags:["famille","nature","gratuit"],
    txt:"Du Racou à Collioure par les criques et les falaises, environ 6 km. Retour en train ou en bus. Bien abrité les jours de tramontane.",
    hours:"Libre accès.", closed:""},
-  {name:"Réserve africaine de Sigean", place:null, dist:"Mardi 29 · sur la route", tags:["petits","animaux","journée"],
+  {name:"Réserve africaine de Sigean", place:null, dist:"Mercredi 30 · 45 min de Théza", tags:["petits","animaux","journée"],
    txt:"Safari en voiture puis parc à pied : lions, girafes, rhinocéros, éléphants. Sur l'A9 entre Narbonne et Perpignan, à 1 h 45 de Toulouse et 45 minutes de Théza.",
-   hours:"Entrée de 10h à 16h selon le créneau réservé. Adulte 34 €, enfant de 4 à 14 ans 24 €, Lumières d'Afrique comprises (lanternes de 17h30 à 20h pendant les vacances scolaires).", closed:"Prévue le mardi 29 décembre, sur la route depuis Toulouse. Billets en ligne obligatoires."},
+   hours:"Entrée de 10h à 16h selon le créneau réservé. Adulte 34 €, enfant de 4 à 14 ans 24 €, Lumières d'Afrique comprises (lanternes de 17h30 à 20h pendant les vacances scolaires).", closed:"Prévue le mercredi 30 décembre, avec les Lumières d'Afrique, puis la gare de Perpignan sur le retour. Billets en ligne obligatoires."},
   {name:"Théâtre-musée Dalí", place:"figueres", dist:"55 km · 45 min", tags:["ados","culture","espagne","pluie"],
    txt:"Le musée conçu par Dalí lui-même : voiture sous la pluie, salle Mae West, coupole géodésique. Très visuel, il plaît autant aux enfants qu'à Jules.",
    hours:"Entrée en ligne dès 18,50 €. Gratuit avant 8 ans.", closed:"Fermé les 25 décembre et 1er janvier."},
@@ -656,11 +655,11 @@ const PACK = {
 
 const RESA = [
   {id:"theza", t:"Échange chez Lucile, à Théza", s:"Du 28 décembre au 3 janvier, accepté le 21 octobre", def:"confirme"},
-  {id:"lucile2", t:"Prévenir Lucile et caler l'arrivée", s:"Arrivée le mardi 29 en fin d'après-midi ; lits, chauffage, linge, remise des clés", def:"afaire"},
-  {id:"gare", t:"Récupérer Pauline et Jules à la gare de Perpignan", s:"Mercredi 30 décembre, train à 20h05 ; départ de Théza vers 19h40", def:"afaire"},
+  {id:"lucile2", t:"Prévenir Lucile et caler l'arrivée", s:"Arrivée le mardi 29 vers 12h30 ; lits, chauffage, linge, remise des clés", def:"afaire"},
+  {id:"gare", t:"Récupérer Pauline et Jules à la gare de Perpignan", s:"Mercredi 30 décembre, train à 20h05 ; départ de Sigean vers 19h15", def:"afaire"},
   {id:"autres2", t:"Prévenir les autres hôtes", s:"Auriane, Marjorie, Katla, Marine et Rémy, Sabrina et Julien, Nicolas, Florian et Anne-Sophie", def:"afaire"},
   {id:"fetes", t:"Programme officiel des fêtes 2026-2027", s:"À consulter début décembre sur le site de la ville", def:"afaire"},
-  {id:"sigean3", t:"Billets Réserve de Sigean, mardi 29", s:"Achat en ligne obligatoire, créneau d'entrée entre 10h et 16h ; 1 adulte et 2 enfants", def:"afaire"},
+  {id:"sigean3", t:"Billets Réserve de Sigean, mercredi 30", s:"Achat en ligne obligatoire, créneau d'entrée vers 11h15 ; 1 adulte et 2 enfants", def:"afaire"},
   {id:"dali", t:"Billets musée Dalí", s:"Créneau horaire en ligne", def:"optionnel"},
   {id:"courses", t:"Courses du réveillon", s:"Le 30, les magasins ferment tôt le 31", def:"afaire"}
 ];
