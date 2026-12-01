@@ -541,8 +541,8 @@ const DAYS = [
   {d:"2026-12-29", title:"Arrivée à Théza", places:["maison","elne","esplanade","larrieu"],
    slots:[["10h","Départ de Toulouse avec Hélia et Noé, sans se presser après le retour de Nantes. Environ 2 h 15 de route."],["12h30","Arrivée chez Lucile, déjeuner, installation."],["Début d'après-midi","Courses du réveillon à Elne, à 5 minutes : les magasins ferment tôt le 31."],["15h–19h","Animations enfants sur l'esplanade d'Argelès (poneys, kart à voile), ou balade au Mas Larrieu."],["Soir","Dîner à la maison, premier tour du village et du parc."]]},
   {d:"2026-12-30", title:"Safari et Lumières d'Afrique, puis la gare", places:["maison","perpignan"],
-   slots:[["Matin","Saut au marché du mercredi à Théza si l'on est prêts tôt."],["10h30","Départ vers la Réserve africaine de Sigean, environ 45 minutes."],["11h15–17h","Safari en voiture (lions, rhinocéros, girafes), puis le parc à pied avec les ours, les éléphants et les zèbres. Pause goûter."],["17h30","Allumage des Lumières d'Afrique, lanternes géantes comprises dans le billet. Dîner sur le pouce sur place."],["19h15","Départ vers la gare de Perpignan, environ 40 minutes."],["20h05","Arrivée du train de Pauline et Jules, puis retour à Théza vers 20h30."]],
-   warn:"Billets en ligne obligatoires, créneau d'entrée à réserver ; toute sortie du parc est définitive. Par forte tramontane, inverser avec le mardi et garder la gare le 30. En cas de retard du train, prévoir de quoi patienter dans la voiture."},
+   slots:[["Matin","Saut au marché du mercredi à Théza si l'on est prêts tôt."],["10h10","Départ vers la Réserve africaine de Sigean, environ 45 minutes (RD 6009, 19 chemin Hameau du Lac, 11130 Sigean)."],["11h–17h","Safari en voiture (lions, rhinocéros, girafes), puis le parc à pied avec les ours, les éléphants et les zèbres. Pause goûter."],["17h30","Allumage des Lumières d'Afrique, lanternes géantes comprises dans le billet. Dîner sur le pouce sur place."],["19h15","Départ vers la gare de Perpignan, environ 40 minutes."],["20h05","Arrivée du train de Pauline et Jules, puis retour à Théza vers 20h30."]],
+   warn:"Billets pris : entrée à 11h, Safari et Parc à pied. Toute sortie du parc est définitive. Par forte tramontane, inverser avec le mardi et garder la gare le 30. En cas de retard du train, prévoir de quoi patienter dans la voiture."},
   {d:"2026-12-31", star:true, title:"Saint-Sylvestre", places:["esplanade","figueres"],
    slots:[["Journée","Au choix : musée Dalí à Figueres, Perpignan et le Castillet, ou une journée calme au village."],["Fin d'après-midi","Préparation du dîner, apéritif à la maison."],["21h","Réveillon sur l'esplanade d'Argelès : DJ et piste de danse en bord de mer."],["Minuit","Feu d'artifice au-dessus de la mer."]],
    warn:"Théza est à 15 minutes d'Argelès : prévoir un conducteur pour le retour après minuit. Le Château royal de Collioure est souvent fermé le 31."},
@@ -613,7 +613,7 @@ const TRIPS = [
    hours:"Libre accès.", closed:""},
   {name:"Réserve africaine de Sigean", place:null, dist:"Mercredi 30 · 45 min de Théza", tags:["petits","animaux","journée"],
    txt:"Safari en voiture puis parc à pied : lions, girafes, rhinocéros, éléphants. Sur l'A9 entre Narbonne et Perpignan, à 1 h 45 de Toulouse et 45 minutes de Théza.",
-   hours:"Entrée de 10h à 16h selon le créneau réservé. Adulte 34 €, enfant de 4 à 14 ans 24 €, Lumières d'Afrique comprises (lanternes de 17h30 à 20h pendant les vacances scolaires).", closed:"Prévue le mercredi 30 décembre, avec les Lumières d'Afrique, puis la gare de Perpignan sur le retour. Billets en ligne obligatoires."},
+   hours:"Entrée de 10h à 16h selon le créneau réservé. Adulte 34 €, enfant de 4 à 14 ans 24 €, Lumières d'Afrique comprises (lanternes de 17h30 à 20h pendant les vacances scolaires).", closed:"Billets pris pour le mercredi 30 décembre, entrée à 11h. Lumières d'Afrique le soir, puis la gare de Perpignan sur le retour."},
   {name:"Théâtre-musée Dalí", place:"figueres", dist:"55 km · 45 min", tags:["ados","culture","espagne","pluie"],
    txt:"Le musée conçu par Dalí lui-même : voiture sous la pluie, salle Mae West, coupole géodésique. Très visuel, il plaît autant aux enfants qu'à Jules.",
    hours:"Entrée en ligne dès 18,50 €. Gratuit avant 8 ans.", closed:"Fermé les 25 décembre et 1er janvier."},
@@ -659,7 +659,7 @@ const RESA = [
   {id:"gare", t:"Récupérer Pauline et Jules à la gare de Perpignan", s:"Mercredi 30 décembre, train à 20h05 ; départ de Sigean vers 19h15", def:"afaire"},
   {id:"autres2", t:"Prévenir les autres hôtes", s:"Auriane, Marjorie, Katla, Marine et Rémy, Sabrina et Julien, Nicolas, Florian et Anne-Sophie", def:"afaire"},
   {id:"fetes", t:"Programme officiel des fêtes 2026-2027", s:"À consulter début décembre sur le site de la ville", def:"afaire"},
-  {id:"sigean3", t:"Billets Réserve de Sigean, mercredi 30", s:"Achat en ligne obligatoire, créneau d'entrée vers 11h15 ; 1 adulte et 2 enfants", def:"afaire"},
+  {id:"sigean4", t:"Billets Réserve de Sigean, mercredi 30", s:"Pris le 1er décembre : entrée à 11h, Safari et Parc à pied", def:"fait"},
   {id:"dali", t:"Billets musée Dalí", s:"Créneau horaire en ligne", def:"optionnel"},
   {id:"courses", t:"Courses du réveillon", s:"Le 30, les magasins ferment tôt le 31", def:"afaire"}
 ];
