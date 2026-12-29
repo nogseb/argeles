@@ -1,4 +1,5 @@
 <title>Argelès, Nouvel An 2027</title>
+<meta name="claude:search" content="Carnet de voyage en français pour un Nouvel An en famille à Théza et Argelès-sur-Mer : maison, programme jour par jour calé sur la météo, fêtes et feu d'artifice du 31 décembre, escapades, carte, listes de préparation. Aussi appelé itinéraire, planning ou road trip.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,6 +32,7 @@
 
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}
+:root{padding-top:env(safe-area-inset-top, 0px); padding-bottom:env(safe-area-inset-bottom, 0px)}
 html{-webkit-text-size-adjust:100%; scroll-padding-top:calc(var(--nav-h) + 14px); scroll-behavior:smooth}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
 body{margin:0; background:var(--paper); color:var(--ink); font-family:var(--f-body); font-size:1.03rem; line-height:1.55; overflow-x:hidden}
@@ -549,8 +551,8 @@ const PLACES = {
 const DAYS = [
   {d:"2026-12-29", title:"Départ à 15h, arrivée à la nuit", places:["maison","elne"],
    wx:["Venté","14 °C, sec. Tramontane sur l'A61 et l'A9, rafales de 40 à 65 km/h, qui tombe dans la soirée."], lv:"wind",
-   slots:[["15h","Départ de Toulouse avec Hélia et Noé. Environ 2 h 15 de route, pause comprise compter 2 h 30."],["17h30","Arrivée chez Lucile à la tombée de la nuit : clés, chauffage, lits."],["18h15","Courses à Elne, à 5 minutes : dîner du soir, pique-nique du 30 et gros du réveillon."],["Soir","Dîner simple et coucher tôt : départ à 10h10 demain."]],
-   alt:"Si les enfants ont encore de l'énergie : chalets gourmands et concert rock d'Octopus à 20h sur l'esplanade d'Argelès, à 15 minutes.",
+   slots:[["15h","Départ de Toulouse avec Hélia et Noé. Environ 2 h 15 de route, 2 h 30 avec une pause."],["17h30","Arrivée chez Lucile à la tombée de la nuit : clés, chauffage, lits."],["18h15","Courses à Elne, à 5 minutes : dîner du soir, pique-nique du 30 et gros du réveillon."],["Soir","Dîner simple et coucher tôt : départ à 10h10 demain."]],
+   altl:"Option", alt:"Si les enfants ont encore de l'énergie : chalets gourmands et concert rock d'Octopus à 20h sur l'esplanade d'Argelès, à 15 minutes.",
    warn:"Prévenir Lucile du nouvel horaire d'arrivée. Conduite prudente entre Carcassonne et Leucate, exposés au vent de travers."},
   {d:"2026-12-30", title:"Safari et Lumières d'Afrique, puis la gare", places:["maison","perpignan"],
    wx:["Calme","6 à 11 °C, nuageux et sec, presque sans vent : la meilleure journée pour Sigean."], lv:"ok",
@@ -574,7 +576,7 @@ const DAYS = [
   {d:"2027-01-03", title:"Ménage et retour", places:["maison","port"],
    wx:["Dégradé","Pluie dans la nuit, puis tramontane froide : 8 °C, rafales de 55 à 75 km/h, plus fortes l'après-midi."], lv:"wind",
    slots:[["Matin","Petit déjeuner, rangement, ménage, remise des clés à Théza."],["11h","Route vers Toulouse, avant le renforcement du vent. Arrivée vers 13h30."]],
-   alt:"Si le vent est moins fort que prévu : rester pour la parade des Rois mages, à 16h sur les quais du port d'Argelès, avec friandises pour les enfants. Retour à Toulouse vers 19h30.",
+   altl:"Option", alt:"Si le vent est moins fort que prévu : rester pour la parade des Rois mages, à 16h sur les quais du port d'Argelès, avec friandises pour les enfants. Retour à Toulouse vers 19h30.",
    warn:"Décider le samedi soir, avec la dernière prévision."}
 ];
 
@@ -748,7 +750,7 @@ function renderDays(){
         </div>
         ${d.wx ? `<div class="dwx dwx-${d.lv}"><b>${esc(d.wx[0])}</b><span>${esc(d.wx[1])}</span></div>` : ""}
         <ul class="slots">${d.slots.map(s => `<li><span class="t">${esc(s[0])}</span><span class="x">${esc(s[1])}</span></li>`).join("")}</ul>
-        ${d.alt ? `<div class="alt"><b>Plan B</b> ${esc(d.alt)}</div>` : ""}
+        ${d.alt ? `<div class="alt"><b>${d.altl || "Plan B"}</b> ${esc(d.alt)}</div>` : ""}
         ${d.warn ? `<div class="warn">${esc(d.warn)}</div>` : ""}
         <div class="dayfoot"><button class="chip" type="button" data-day="${i}">Voir sur la carte</button></div>
       </div>
