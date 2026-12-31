@@ -359,10 +359,10 @@ footer ol{padding-left:18px; margin:6px 0 0; display:grid; gap:2px}
 <section id="programme" class="wrap">
   <div class="sec-h">
     <h2>Programme jour par jour</h2>
-    <p>Programme recomposé le 29 décembre autour de la météo : le plein air dans les créneaux calmes, les visites et la maison quand la tramontane souffle. Départ de Toulouse le mardi 29 à 15h ; Pauline et Jules arrivent en gare de Perpignan le mercredi 30 à 20h05 ; retour le dimanche 3.</p>
+    <p>Programme recomposé le 31 décembre autour de la météo : le plein air dans les créneaux calmes, les visites et la maison quand la tramontane souffle. Départ de Toulouse le mardi 29 à 15h ; Pauline et Jules arrivent en gare de Perpignan le mercredi 30 à 20h05 ; retour le dimanche 3.</p>
   </div>
   <div class="days" id="days"></div>
-  <p class="note">Prévisions relevées le 29 décembre (meteo60, mise à jour de 11h44). Fiables jusqu'au 1er janvier, plus incertaines ensuite : les revérifier chaque matin. Vigilances en cours sur <a href="https://vigilance.meteofrance.fr" target="_blank" rel="noopener">vigilance.meteofrance.fr</a>.</p>
+  <p class="note">Prévisions relevées le 31 décembre (meteo60, mises à jour de 11h45 et 14h52). Pour samedi et dimanche, les revérifier chaque matin. Vigilances en cours sur <a href="https://vigilance.meteofrance.fr" target="_blank" rel="noopener">vigilance.meteofrance.fr</a>.</p>
 </section>
 
 <section id="fetes" class="wrap">
@@ -511,7 +511,8 @@ footer ol{padding-left:18px; margin:6px 0 0; display:grid; gap:2px}
   <p style="margin-top:10px">Sources</p>
   <ol>
     <li><a href="https://www.ville-argelessurmer.fr/les-fetes-inouies-0" target="_blank" rel="noopener">Ville d'Argelès-sur-Mer, programme officiel des Fêtes inouïes 2026-2027</a></li>
-    <li><a href="https://www.meteo60.fr/previsions-meteo-france-argeles-sur-mer.html" target="_blank" rel="noopener">Météo60, prévisions à Argelès-sur-Mer, 29 décembre 2026</a></li>
+    <li><a href="https://www.meteo60.fr/previsions-meteo-france-argeles-sur-mer.html" target="_blank" rel="noopener">Météo60, prévisions à Argelès-sur-Mer, 31 décembre 2026</a></li>
+    <li><a href="https://www.oniria.fr/noel-a-oniria-en-route-pour-les-reves-eveilles/" target="_blank" rel="noopener">Oniria, programme de Noël jusqu'au 3 janvier 2027</a> et <a href="https://www.oniria.fr/en/plan-your-visit/tickets/" target="_blank" rel="noopener">billetterie</a></li>
     <li><a href="https://www.tourisme-occitanie.com/fr/fiche/fete-et-manifestation/chateau-royal-de-collioure-les-rendez-vous-de-l-hiver-collioure_TFOFMALAR066V52ZXNA/" target="_blank" rel="noopener">Tourisme Occitanie, Château royal de Collioure, les rendez-vous de l'hiver</a></li>
     <li><a href="https://www.salvador-dali.org/en/museums/dali-theatre-museum-in-figueres/" target="_blank" rel="noopener">Fondation Gala-Salvador Dalí, horaires du Théâtre-musée</a></li>
     <li><a href="https://www.reserveafricainesigean.fr/en/visit-the-reserve/lumieres-d-afrique/" target="_blank" rel="noopener">Réserve africaine de Sigean, Lumières d'Afrique 2026-2027</a></li>
@@ -544,6 +545,7 @@ const PLACES = {
   ceret:    {name:"Céret", lat:42.486, lon:2.748, txt:"Vieux pont, platanes et musée d'art moderne, au pied du Vallespir."},
   figueres: {name:"Figueres", lat:42.267, lon:2.961, txt:"Théâtre-musée Dalí, en Espagne. Fermé le 1er janvier et le 25 décembre, billets en ligne conseillés."},
   cadaques: {name:"Cadaqués", lat:42.289, lon:3.278, txt:"Village blanc de la presqu'île du cap de Creus. Journée longue : la route côtière est lente."},
+  oniria:   {name:"Oniria, Canet", lat:42.7017, lon:3.0358, txt:"Aquarium de Canet-en-Roussillon, 2 boulevard de la Jetée, à côté du port et de la plage. Ouvert tous les jours de 10h à 19h."},
   stcyprien:{name:"Saint-Cyprien", lat:42.618, lon:3.006, txt:"Station voisine, port de plaisance et longue plage."}
 };
 
@@ -557,23 +559,23 @@ const DAYS = [
    wx:["Calme","6 à 11 °C, nuageux et sec, presque sans vent : la meilleure journée pour Sigean."], lv:"ok",
    slots:[["Matin","Saut au marché du mercredi à Théza pour compléter les courses."],["10h10","Départ vers la Réserve africaine de Sigean, environ 45 minutes (RD 6009, 19 chemin Hameau du Lac, 11130 Sigean)."],["11h–17h","Safari en voiture (lions, rhinocéros, girafes), pique-nique, puis le parc à pied avec les ours, les éléphants et les zèbres."],["17h30","Allumage des Lumières d'Afrique, lanternes géantes comprises dans le billet. Dîner sur le pouce sur place."],["19h15","Départ vers la gare de Perpignan, environ 40 minutes."],["20h05","Arrivée du train de Pauline et Jules, puis retour à Théza vers 20h30."]],
    warn:"Billets pris : entrée à 11h, toute sortie est définitive. Il fera 8 °C le soir : bonnets et gants pour les lanternes."},
-  {d:"2026-12-31", star:true, title:"Collioure, puis le réveillon", places:["collioure","maison","esplanade"],
-   wx:["Vent fort l'après-midi","Matinée calme et grise, 10 °C. Tramontane dès la mi-journée, rafales de 65 à 70 km/h, puis baisse : 40 km/h vers 22h, 25 km/h vers 1h. Ressenti proche de 0 °C à minuit."], lv:"wind",
-   slots:[["10h15","Départ pour Collioure : le port, le clocher et les ruelles avant que le vent se lève."],["12h30","Déjeuner à Collioure."],["13h30","Château royal, à l'abri du vent : parcours-jeux, puis visite famille à 14h30, dès 4 ans. Fermeture à 17h. 9 € par adulte, gratuit pour les moins de 18 ans."],["16h","Retour à Théza : sieste ou salle de jeux, préparation du dîner."],["19h30","Dîner de réveillon à la maison."],["22h","Départ pour Argelès, bien couverts. Maquillage et photobox pour les enfants jusqu'à minuit, DJ Mast et le saxophoniste Thoj."],["Minuit","Feu d'artifice, puis retour vers 0h45. La fête continue jusqu'à 2h."]],
+  {d:"2026-12-31", star:true, title:"Plage d'Argelès, puis le réveillon", places:["esplanade","maison"],
+   wx:["Vent fort","13 °C, ciel dégagé. Tramontane : rafales de 55 à 60 km/h l'après-midi, 60 à 70 km/h vers 19h. Accalmie attendue autour de minuit, à une heure encore incertaine. Ressenti de 3 à 5 °C."], lv:"wind",
+   slots:[["16h","Balade sur la plage d'Argelès, puis chalets gourmands. Arcade et jeux de coopération pour les enfants jusqu'à 19h."],["17h20","Coucher du soleil, puis retour à Théza vers 18h pour préparer le dîner."],["19h30","Dîner de réveillon à la maison."],["22h","Départ pour Argelès, bien couverts. Maquillage et photobox pour les enfants jusqu'à minuit, DJ Mast et le saxophoniste Thoj."],["Minuit","Feu d'artifice, puis retour vers 0h45. La fête continue jusqu'à 2h."]],
    alt:"Si le feu d'artifice est annulé à cause du vent : minuit à la maison, avec jeux et cotillons.",
-   warn:"Prévoir un conducteur sobre pour les 15 minutes de retour. Arriver vers 22h15 laisse le temps de se garer et de passer au maquillage."},
+   warn:"Pas de cerf-volant aujourd'hui : rafales trop fortes, et le vent souffle vers le large. Demander sur place si le feu d'artifice est maintenu. Prévoir un conducteur sobre pour le retour."},
   {d:"2027-01-01", star:true, title:"Premier plouf et sentier du littoral", places:["esplanade","racou"],
-   wx:["Calme","7 °C vers 10h, 13 °C vers 13h, nuageux, presque sans vent. Petite averse possible en soirée."], lv:"ok",
+   wx:["Calme","6 à 8 °C vers 10h, 11 °C vers 13h, 12 °C l'après-midi, nuageux, rafales sous 20 km/h. Petite averse possible vers 19h."], lv:"ok",
    slots:[["10h30","Rendez-vous des baigneurs sur la plage, échauffement zumba à 10h45."],["11h","Départ du « 1er plouf 2027 », puis chocolat ou vin chaud offert."],["12h","Concert électro-lounge avec tous les DJ du réveillon, déjeuner aux chalets gourmands."],["14h30","Sentier du littoral depuis le Racou, aller-retour d'une heure et demie dans les criques. Retour avant la nuit, vers 17h20."],["Soir","Soirée calme à la maison."]],
    alt:"Enfants fatigués : rester sur l'esplanade, jeux gonflables de 14h à 18h, arcade de 15h à 19h, initiation avec Laes Dance Events de 16h à 18h.",
    warn:"Jour férié : Château royal et musée Dalí fermés, peu de commerces ouverts."},
-  {d:"2027-01-02", title:"Albères le matin, Dalí ou chapiteau l'après-midi", places:["valmy","figueres","esplanade"],
-   wx:["Doux, puis venté","14 °C à 10h, jusqu'à 18 °C, calme jusqu'en début d'après-midi. Rafales vers 60 km/h à 16h, pluie possible en soirée."], lv:"mid",
-   slots:[["9h30","Montée à la chapelle Saint-Laurent-du-Mont depuis Valmy, boucle d'environ 2 heures, pendant que le temps est doux et sans vent."],["12h30","Déjeuner à la maison ou à Argelès."],["14h","Au choix, à l'abri : musée Dalí à Figueres (45 minutes, dernière entrée vers 17h15), ou esplanade d'Argelès, jeux gonflables de 14h à 18h et arcade de 15h à 19h."],["20h30","Concert du Kitsch Band sous le chapiteau, tubes des années 80, 90 et 2000."],["Soir","Bagages prêts avant de se coucher."]],
-   alt:"S'il pleut dès le matin : musée Dalí le matin, puis exposition de crèches à la Galerie Marianne d'Argelès, de 15h à 18h, entrée libre.",
-   warn:"Prévision encore incertaine : certains modèles voient de la pluie dès la journée. Tour de la Massane déconseillée, la crête est trop exposée au vent."},
+  {d:"2027-01-02", star:true, title:"Cerf-volant et aquarium Oniria", places:["valmy","oniria","esplanade"],
+   wx:["Calme, puis très venté","11 °C et presque pas de vent le matin, 15 °C vers 13h. La tramontane se lève à la mi-journée, puis rafales de 70 km/h de 16h à 19h. Pas de pluie prévue."], lv:"mid",
+   slots:[["9h30","Pour les courageux : montée à la chapelle Saint-Laurent-du-Mont depuis Valmy, boucle d'environ 2 heures. Sinon, matinée tranquille à la maison."],["12h15","Plage de Canet : pique-nique et cerf-volant, pendant que le vent se lève."],["14h","Aquarium Oniria, à l'abri : 83 bassins, requins, jeu de piste des étoiles et mascottes Yna et Ony jusqu'à 17h. Compter 1 h 30 à 2 heures."],["16h30","Retour à Théza, dîner et bagages."],["20h30","Concert du Kitsch Band sous le chapiteau d'Argelès, tubes des années 80, 90 et 2000."]],
+   alt:"Si le vent arrive plus tôt : Oniria dès 10h, et le cerf-volant avant ou après selon les rafales.",
+   warn:"Ranger le cerf-volant dès que les rafales dépassent 40 km/h : le créneau peut être court. Billets Oniria à horaire fixe, ni échangeables ni remboursables."},
   {d:"2027-01-03", title:"Ménage et retour", places:["maison","port"],
-   wx:["Dégradé","Pluie dans la nuit, puis tramontane froide : 8 °C, rafales de 55 à 75 km/h, plus fortes l'après-midi."], lv:"wind",
+   wx:["Vent froid","Sec, 8 °C vers 10h. Tramontane : rafales de 45 km/h le matin, 60 à 70 km/h l'après-midi."], lv:"wind",
    slots:[["Matin","Petit déjeuner, rangement, ménage, remise des clés à Théza."],["11h","Route vers Toulouse, avant le renforcement du vent. Arrivée vers 13h30."]],
    altl:"Option", alt:"Si le vent est moins fort que prévu : rester pour la parade des Rois mages, à 16h sur les quais du port d'Argelès, avec friandises pour les enfants. Retour à Toulouse vers 19h30.",
    warn:"Décider le samedi soir, avec la dernière prévision."}
@@ -635,6 +637,9 @@ const TRIPS = [
   {name:"Réserve africaine de Sigean", place:null, dist:"Mercredi 30 · 45 min de Théza", tags:["petits","animaux","journée"],
    txt:"Safari en voiture puis parc à pied : lions, girafes, rhinocéros, éléphants. Sur l'A9 entre Narbonne et Perpignan, à 1 h 45 de Toulouse et 45 minutes de Théza.",
    hours:"Entrée de 10h à 16h selon le créneau réservé. Adulte 34 €, enfant de 4 à 14 ans 24 €, Lumières d'Afrique comprises (lanternes de 17h30 à 20h pendant les vacances scolaires).", closed:"Billets pris pour le mercredi 30 décembre, entrée à 11h. Lumières d'Afrique le soir, puis la gare de Perpignan sur le retour."},
+  {name:"Aquarium Oniria", place:"oniria", dist:"Samedi 2 · 20 min de Théza", tags:["petits","animaux","pluie"],
+   txt:"Le grand aquarium de Canet : 83 bassins, du mont Canigou aux récifs coralliens, et un bassin de requins. Jeu de piste de Noël et mascottes jusqu'au 3 janvier, compris dans le billet.",
+   hours:"Tous les jours de 10h à 19h. Adulte et dès 11 ans 17 €, enfant de 3 à 10 ans 13 € ; tarifs annoncés en évolution au 1er janvier.", closed:"Billets à horaire fixe, ni échangeables ni remboursables."},
   {name:"Théâtre-musée Dalí", place:"figueres", dist:"55 km · 45 min", tags:["ados","culture","espagne","pluie"],
    txt:"Le musée conçu par Dalí lui-même : voiture sous la pluie, salle Mae West, coupole géodésique. Très visuel, il plaît autant aux enfants qu'à Jules.",
    hours:"Entrée en ligne dès 18,50 €. Gratuit avant 8 ans.", closed:"Fermé les 25 décembre et 1er janvier."},
@@ -681,10 +686,10 @@ const RESA = [
   {id:"autres2", t:"Prévenir les autres hôtes", s:"Auriane, Marjorie, Katla, Marine et Rémy, Sabrina et Julien, Nicolas, Florian et Anne-Sophie", def:"afaire"},
   {id:"fetes2", t:"Programme officiel des fêtes 2026-2027", s:"Publié et intégré au carnet le 29 décembre", def:"fait"},
   {id:"sigean4", t:"Billets Réserve de Sigean, mercredi 30", s:"Pris le 1er décembre : entrée à 11h, Safari et Parc à pied", def:"fait"},
-  {id:"dali", t:"Billets musée Dalí, samedi 2", s:"Option de l'après-midi, créneau à réserver en ligne", def:"optionnel"},
+  {id:"oniria", t:"Billets Oniria, samedi 2", s:"Créneau de 14h à réserver en ligne ; regarder le pack famille, 2 adultes et 2 enfants, plus un billet pour Jules", def:"afaire"},
   {id:"courses2", t:"Courses du réveillon", s:"Mardi 29 en arrivant, à Elne ; complément au marché de Théza le mercredi matin", def:"afaire"},
   {id:"feu", t:"Vérifier le maintien du feu d'artifice", s:"Jeudi 31 dans l'après-midi, à cause du vent ; office de tourisme : 04 68 81 15 85", def:"afaire"},
-  {id:"retour", t:"Choisir l'heure du retour", s:"Samedi 2 au soir, selon la pluie et la tramontane du dimanche", def:"afaire"}
+  {id:"retour", t:"Choisir l'heure du retour", s:"Samedi 2 au soir, selon la tramontane du dimanche", def:"afaire"}
 ];
 const STATUS = {afaire:"À faire", demande:"Demandé", confirme:"Confirmé", optionnel:"Optionnel", fait:"Fait"};
 
@@ -797,7 +802,7 @@ const VIEWS = {
 /* Position des étiquettes : r = à droite, l = à gauche, décalage vertical en px ; null = pas d'étiquette */
 const LBL = {
   near:{maison:["r",-4], esplanade:["r",4], village:["l",4], larrieu:["r",4], racou:["l",14], valmy:["l",4], massane:["r",4], collioure:["r",-6], portvendres:["r",12], banyuls:["l",4], elne:["l",8], stcyprien:["r",4]},
-  wide:{maison:["l",4], esplanade:null, village:["l",4], larrieu:null, racou:null, valmy:null, massane:null, collioure:["r",4], portvendres:null, banyuls:["r",4], elne:["l",4], stcyprien:["r",4], perpignan:["r",4], ceret:["r",4], figueres:["r",4], cadaques:["l",4]}
+  wide:{maison:["l",4], esplanade:null, village:["l",4], larrieu:null, racou:null, valmy:null, massane:null, collioure:["r",4], portvendres:null, banyuls:["r",4], elne:["l",4], stcyprien:["r",4], perpignan:["l",4], oniria:["r",4], ceret:["r",4], figueres:["r",4], cadaques:["l",4]}
 };
 let view = "near";
 const K = Math.cos(42.5 * Math.PI / 180), MW = 560, MH = 600;
@@ -887,7 +892,7 @@ async function liveWeather(){
     box.innerHTML = `<h3 style="font-size:1.2rem; margin-bottom:10px">Prévisions sur place</h3><div class="fc">${rows.map(x => { const dt = parseDay(x.t);
       return `<div class="panel wx"><span>${DOW[dt.getDay()].slice(0,3)}. ${dt.getDate()}</span><b>${Math.round(x.mn)}° / ${Math.round(x.mx)}°</b><span>${CODE(x.c)}, rafales ${Math.round(x.w)} km/h</span></div>`; }).join("")}</div>`;
   } catch(e) {
-    box.innerHTML = `<p class="note">Prévisions en direct indisponibles ici. Voir la météo relevée le 29 décembre sur chaque journée du programme.</p>`;
+    box.innerHTML = `<p class="note">Prévisions en direct indisponibles ici. Voir la météo relevée le 31 décembre sur chaque journée du programme.</p>`;
   }
 }
 
